@@ -52,7 +52,7 @@ Rails are one-way: land on them from above. Hold Up at a fork to choose the uppe
 
 Finish a run to see your time, medal, points, stunt count, top speed, and wipeouts. The League screen shows local best times and medals. A translucent best-run ghost races beside you using the same fixed 60 Hz rider physics and saved controls, including checkpoint resets; countdown and pause freeze both racers. Only a strictly faster run replaces the best time and its matching ghost. Existing records remain intact without invented replay data. Replays are captured for runs up to 20 minutes; longer best runs retain their time but clear an older ghost. Damaged or incompatible replay data drops independently of records and settings, and unreadable save files are never overwritten by fallback progress. Options include keyboard remapping, text scaling, high contrast, reduced motion, camera shake, and audio settings.
 
-Multiplayer is a disabled “coming soon” menu item. Desktop and Web are the current development targets; native Android and iOS work is deprioritized. The release above contains desktop apps only. The Web build can be exported from source or downloaded from the CI artifact once its workflow has run; it is not published to a playable website yet. Linux builds are not available.
+Multiplayer is a disabled “coming soon” menu item. Desktop and Web are the current development targets; native Android and iOS work is deprioritized. The release above contains desktop apps only. **[Play Uniloop in your browser](https://rwrife.github.io/uniloop/)** — the Web export is deployed to GitHub Pages after changes reach `main`. Linux builds are not available.
 
 ## Controls
 
@@ -134,6 +134,8 @@ godot --headless --path . --export-release "Windows Desktop" build/windows/unilo
 The [release workflow](.github/workflows/release.yml) builds and publishes the Windows zip on `v*` tags or manual dispatch. For manual dispatch, use `main` and supply a `release_tag`, such as `v0.2.0`. The macOS workflow uploads a build artifact; attaching the Mac zip to a release is a separate step.
 
 ### Web
+
+Play the hosted game at **[rwrife.github.io/uniloop](https://rwrife.github.io/uniloop/)**.
 
 With the matching Godot export templates installed:
 
