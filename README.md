@@ -4,6 +4,8 @@ An offline, single-player momentum racer for **macOS and Windows**. Ride a unicy
 
 ## Download and play
 
+**[Play Uniloop in your browser](https://rwrife.github.io/uniloop/)** — the Web export is deployed to GitHub Pages after changes reach `main`.
+
 **[Uniloop v0.2.0 — macOS and Windows](https://github.com/rwrife/uniloop/releases/tag/v0.2.0)**
 
 | Platform | Download | Run |
@@ -52,7 +54,7 @@ Rails are one-way: land on them from above. Hold Up at a fork to choose the uppe
 
 Finish a run to see your time, medal, points, stunt count, top speed, and wipeouts. The League screen shows local best times and medals. A translucent best-run ghost races beside you using the same fixed 60 Hz rider physics and saved controls, including checkpoint resets; countdown and pause freeze both racers. Only a strictly faster run replaces the best time and its matching ghost. Existing records remain intact without invented replay data. Replays are captured for runs up to 20 minutes; longer best runs retain their time but clear an older ghost. Damaged or incompatible replay data drops independently of records and settings, and unreadable save files are never overwritten by fallback progress. Options include keyboard remapping, text scaling, high contrast, reduced motion, camera shake, and audio settings.
 
-Multiplayer is a disabled “coming soon” menu item. Desktop and Web are the current development targets; native Android and iOS work is deprioritized. The release above contains desktop apps only. **[Play Uniloop in your browser](https://rwrife.github.io/uniloop/)** — the Web export is deployed to GitHub Pages after changes reach `main`. Linux builds are not available.
+Multiplayer is a disabled “coming soon” menu item. Desktop and Web are the current development targets; native Android and iOS work is deprioritized. The release above contains desktop apps only. Linux builds are not available.
 
 ## Controls
 
